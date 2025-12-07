@@ -1,0 +1,7 @@
+{
+  "name": "Tatami House Guide",
+  "description": "A curated travel guide for guests of Tatami House in Usui, Chiba, featuring local dining and sightseeing recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
